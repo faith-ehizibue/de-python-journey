@@ -1,5 +1,3 @@
-from decimal import Decimal
-
 #1. Raw incoming rows (strings)
 raw_tx_id = '90012'
 raw_amount = '125000.50'
