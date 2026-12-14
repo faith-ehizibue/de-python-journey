@@ -1,11 +1,12 @@
+from decimal import Decimal
 # Raw gross amount
 gross_amount = '100000.00'
-gross_amount = float(gross_amount)
+gross_amount = Decimal(gross_amount)
 
 # CONSTANTS for rate
-GATEWAY_FEE_RATE =  1.5 / 100 # convert percentage to decimal
-VAT_RATE = 7.5 / 100 # convert percentage to decimal
-HIGH_VALUE_THRESHOLD = 100000.0
+GATEWAY_FEE_RATE =  Decimal(1.5 / 100) # convert percentage to decimal
+VAT_RATE = Decimal(7.5 / 100) # convert percentage to decimal
+HIGH_VALUE_THRESHOLD = Decimal(100000.0)
 
 # financial calculationse
 gateway_fee = round(gross_amount * GATEWAY_FEE_RATE, 2)
